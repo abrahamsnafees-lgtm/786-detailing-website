@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>786 Detailing & Upholstery Cleaning</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+
+  <!-- HERO SECTION -->
+  <header class="hero">
+    <h1>786 Detailing & Upholstery Cleaning</h1>
+    <p>Professional Mobile Vehicle Detailing & Upholstery Cleaning</p>
+
+    <div class="buttons">
+      <a class="btn" href="https://wa.me/27640660445" target="_blank">
+        📲 WhatsApp Quote
+      </a>
+
+      <a class="btn call" href="tel:+27640660445">
+        📞 Call Now
+      </a>
+    </div>
+
+    <p class="note">🚗 Call-out included on selected packages</p>
+  </header>
+
+  <!-- SERVICES -->
+  <section class="section">
+    <h2>Our Services</h2>
+
+    <div class="grid">
+      <div class="card">🚗 Full Vehicle Detailing</div>
+      <div class="card">🪑 Upholstery Cleaning</div>
+      <div class="card">🧽 Deep Stain Removal</div>
+      <div class="card">🚙 Interior Refresh</div>
+      <div class="card">🛠️ Fleet & Commercial Cleaning</div>
+    </div>
+  </section>
+
+  <!-- QUOTE SECTION -->
+  <section class="quote">
+    <h2>Get a Quick Quote</h2>
+    <p>Send us your vehicle type + photos for fast pricing</p>
+
+    <a class="btn" href="https://wa.me/27640660445?text=Hi%20786%20Detailing%2C%20I%20need%20a%20quote%20for%3A%20Vehicle%20type%2C%20service%20needed%2C%20location%20and%20photos" target="_blank">
+      💬 Send WhatsApp Quote
+    </a>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section dark">
+    <h2>Why Choose Us</h2>
+    <ul>
+      <li>✔ Mobile service – we come to you</li>
+      <li>✔ Affordable professional results</li>
+      <li>✔ Fast response times</li>
+      <li>✔ Trusted local service</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <footer>
+    <h3>Contact Us</h3>
+    <p>Nadeem: 083 593 3215</p>
+    <p>Nafees: 064 066 0445</p>
+    <p class="small">© 786 Detailing & Upholstery Cleaning</p>
+  </footer>
+
+</body>
+</html>
